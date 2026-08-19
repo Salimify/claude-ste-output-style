@@ -11,17 +11,30 @@ short sentences, active voice, and a restricted vocabulary.
 
 ## Install
 
+Works on macOS, Linux, and Windows. The installer is a Node.js script — every
+Claude Code user already has Node.
+
 ```bash
 git clone <this-repo-url> claude-ste-output-style
 cd claude-ste-output-style
-./install.sh            # copy the style into ~/.claude/output-styles/
-./install.sh --default  # ...and set it as the global default (needs jq)
+node install.js            # copy the style into <claude>/output-styles/
+node install.js --default  # ...and set it as the global default
 ```
 
-Or install by hand — copy the one file:
+The installer honors `CLAUDE_CONFIG_DIR`; otherwise it uses `~/.claude`
+(`%USERPROFILE%\.claude` on Windows).
+
+Or install by hand — copy the one file into your Claude config's
+`output-styles/` folder:
 
 ```bash
+# macOS / Linux
 cp output-styles/simplified-technical-english.md ~/.claude/output-styles/
+```
+
+```powershell
+# Windows (PowerShell)
+Copy-Item output-styles\simplified-technical-english.md "$env:USERPROFILE\.claude\output-styles\"
 ```
 
 ## Use

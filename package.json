@@ -1,0 +1,19 @@
+{
+  "name": "claude-ste-output-style",
+  "version": "1.0.0",
+  "description": "Simplified Technical English (ASD-STE100) output style for Claude Code",
+  "bin": {
+    "install-ste-output-style": "install.js"
+  },
+  "scripts": {
+    "install-style": "node install.js",
+    "install-style-default": "node install.js --default"
+  },
+  "keywords": [
+    "claude-code",
+    "output-style",
+    "simplified-technical-english",
+    "asd-ste100"
+  ],
+  "license": "MIT"
+}
